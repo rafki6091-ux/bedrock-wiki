@@ -53,7 +53,7 @@ However, this is not supported everywhere so you may need to copy/paste the char
 | Name           | Shortcode          | Character | Unicode | Preview                       |
 | -------------- | ------------------ | --------- | ------- | ----------------------------- |
 | Wooden Pickaxe | `:wood_pickaxe:`   | &#xE108;  | U+E108  | ![](items/wooden_pickaxe.png) |
-| Wooden Sword   | `:wood_sword:`     | &#xE109;  | U+E109  | ![](items/wooden_sword.png)   |
+| Wooden Sword   | `:wood_sword:`     | &#xE109;  | U+E109  | ![](items/netherite_sword.png)   |
 | Crafting Table | `:crafting_table:` | &#xE10A;  | U+E10A  | ![](items/crafting_table.png) |
 | Furnace        | `:furnace:`        | &#xE10B;  | U+E10B  | ![](items/furnace.png)        |
 
